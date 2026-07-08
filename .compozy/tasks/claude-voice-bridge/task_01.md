@@ -1,5 +1,5 @@
 ---
-status: pending
+status: completed
 title: Fork CCBot and set up development environment
 type: infra
 complexity: low
@@ -27,11 +27,11 @@ This task establishes the foundation for all subsequent work: a GitHub fork of s
 </requirements>
 
 ## Subtasks
-- [ ] 1.1 Fork the CCBot repository on GitHub
-- [ ] 1.2 Clone the fork locally and add the `upstream` remote
-- [ ] 1.3 Install dependencies with `uv sync` and confirm `pytest` runs the existing test suite successfully
-- [ ] 1.4 Configure a minimal `~/.ccbot/.env` and confirm the unmodified bot starts without errors
-- [ ] 1.5 Document the fork URL, upstream remote, and setup steps in this project's README
+- [x] 1.1 Fork the CCBot repository on GitHub
+- [x] 1.2 Clone the fork locally and add the `upstream` remote
+- [x] 1.3 Install dependencies with `uv sync` and confirm `pytest` runs the existing test suite successfully
+- [x] 1.4 Configure a minimal `~/.ccbot/.env` and confirm the unmodified bot starts without errors
+- [x] 1.5 Document the fork URL, upstream remote, and setup steps in this project's README
 
 ## Implementation Details
 No application code changes in this task — it is purely environment setup. See TechSpec "Development Sequencing → Build Order" step 1 and ADR-002 for the fork/remote strategy rationale.
@@ -54,9 +54,9 @@ No application code changes in this task — it is purely environment setup. See
 
 ## Tests
 - Unit tests:
-  - [ ] N/A for this task — verified via the existing CCBot test suite passing as-is after clone
+  - [x] N/A for this task — verified via the existing CCBot test suite passing as-is after clone
 - Integration tests:
-  - [ ] Bot process starts locally with a minimal `.env` and connects to the Telegram Bot API without crashing
+  - [x] Bot process starts locally with a minimal `.env` and connects to the Telegram Bot API without crashing
 - Test coverage target: N/A (no new code)
 - All tests must pass (existing CCBot suite, unmodified)
 

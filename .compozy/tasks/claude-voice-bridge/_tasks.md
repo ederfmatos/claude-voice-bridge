@@ -56,7 +56,7 @@ graph:
 
 | # | Title | Status | Complexity |
 |---|-------|--------|------------|
-| 01 | Fork CCBot and set up development environment | pending | low |
+| 01 | Fork CCBot and set up development environment | completed | low |
 | 02 | Rewrite transcribe.py with local faster-whisper | pending | medium |
 | 03 | Implement tts.py — text cleanup and Piper synthesis | pending | medium |
 | 04 | Wire TTS branch into handle_new_message (bot.py) | pending | low |
