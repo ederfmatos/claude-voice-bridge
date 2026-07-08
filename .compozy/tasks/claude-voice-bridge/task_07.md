@@ -3,13 +3,6 @@ status: pending
 title: Create systemd user service for always-on execution
 type: infra
 complexity: low
-dependencies:
-  - task_01
-  - task_02
-  - task_03
-  - task_04
-  - task_05
-  - task_06
 ---
 
 # Task 7: Create systemd user service for always-on execution

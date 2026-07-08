@@ -3,8 +3,6 @@ status: pending
 title: End-to-end manual validation of voice round-trip
 type: test
 complexity: low
-dependencies:
-  - task_07
 ---
 
 # Task 8: End-to-end manual validation of voice round-trip

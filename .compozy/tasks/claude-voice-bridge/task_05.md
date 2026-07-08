@@ -3,9 +3,6 @@ status: pending
 title: Add STT/TTS configuration fields
 type: chore
 complexity: low
-dependencies:
-  - task_02
-  - task_03
 ---
 
 # Task 5: Add STT/TTS configuration fields

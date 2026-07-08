@@ -3,9 +3,6 @@ status: pending
 title: Update pyproject.toml dependencies
 type: chore
 complexity: low
-dependencies:
-  - task_02
-  - task_03
 ---
 
 # Task 6: Update pyproject.toml dependencies

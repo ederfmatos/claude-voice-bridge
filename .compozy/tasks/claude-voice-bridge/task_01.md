@@ -3,7 +3,6 @@ status: pending
 title: Fork CCBot and set up development environment
 type: infra
 complexity: low
-dependencies: []
 ---
 
 # Task 1: Fork CCBot and set up development environment

@@ -3,8 +3,6 @@ status: pending
 title: Implement tts.py — text cleanup and Piper synthesis
 type: backend
 complexity: medium
-dependencies:
-  - task_01
 ---
 
 # Task 3: Implement tts.py — text cleanup and Piper synthesis

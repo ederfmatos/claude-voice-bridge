@@ -3,8 +3,6 @@ status: pending
 title: Wire TTS branch into handle_new_message (bot.py)
 type: backend
 complexity: low
-dependencies:
-  - task_03
 ---
 
 # Task 4: Wire TTS branch into handle_new_message (bot.py)

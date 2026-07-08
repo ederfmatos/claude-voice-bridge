@@ -3,8 +3,6 @@ status: pending
 title: Rewrite transcribe.py with local faster-whisper
 type: backend
 complexity: medium
-dependencies:
-  - task_01
 ---
 
 # Task 2: Rewrite transcribe.py with local faster-whisper
